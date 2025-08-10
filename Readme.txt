@@ -1,0 +1,1 @@
+This is a portfolio project showcasing my skills in web development. The project includes a personal website built with HTML, CSS, and JavaScript, featuring sections for my biography, projects, and contact information.
